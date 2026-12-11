@@ -1,3 +1,5 @@
 # git-conflict-demo
 
-Welcome to git Demo
+Welcome to Git Demo
+
+Hello from David
